@@ -25,11 +25,13 @@ img {
 
 /* ==================== TRANG CHỦ ==================== */
 .theme-home {
-    background-color: #f4efe6;
+    background-color: #f2e8da;
 }
 
 .home-header {
-    background-color: #3b2f2f;
+    background-image: url("https://vi.pngtree.com/freebackground/van-gogh-style-starry-night-sky-with-crescent-moon-and-silhouette-tree_20301176.html");
+    background-size: cover;
+    background-position: center;
     color: #fffdf9;
     text-align: center;
     padding: 45px 20px;
