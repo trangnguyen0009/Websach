@@ -25,13 +25,11 @@ img {
 
 /* ==================== TRANG CHỦ ==================== */
 .theme-home {
-    background-color: #f2e8da;
+    background-color: #f4efe6;
 }
 
 .home-header {
-    background-image: url("https://vi.pngtree.com/freebackground/van-gogh-style-starry-night-sky-with-crescent-moon-and-silhouette-tree_20301176.html");
-    background-size: cover;
-    background-position: center;
+    background-color: #3f6c9e;
     color: #fffdf9;
     text-align: center;
     padding: 45px 20px;
@@ -309,127 +307,127 @@ footer {
 
 /* Sách 1: Vàng nắng hoài niệm */
 .theme-tuoitho {
-    background-color: #f3d37a;
+    background-color: #6e1e2a;
 }
 .theme-tuoitho .book-title-box h1,
 .theme-tuoitho .content-section h2,
 .theme-tuoitho .page-links a {
-    color: #9a4a06;
+    color: #6e1e2a;
 }
 .theme-tuoitho .content-section h2,
 .theme-tuoitho .review-box {
-    border-left-color: #c26d18;
-}
-.theme-tuoitho .review-box {
-    background-color: #fef8e2;
-}
-.theme-tuoitho .genre-tag {
-    background-color: #fef3c7;
-    color: #9a4a06;
-    border-color: #c26d18;
-}
-.theme-tuoitho footer {
-    color: #4a2e08;
-}
-
-/* Sách 2: Xanh đêm bầu trời */
-.theme-hoangtube {
-    background-color: #1e3a5f;
-}
-.theme-hoangtube .book-title-box h1,
-.theme-hoangtube .content-section h2,
-.theme-hoangtube .page-links a {
-    color: #1e3a5f;
-}
-.theme-hoangtube .content-section h2,
-.theme-hoangtube .review-box {
-    border-left-color: #d4a017;
-}
-.theme-hoangtube .review-box {
-    background-color: #eef5fc;
-}
-.theme-hoangtube .genre-tag {
-    background-color: #e3eef8;
-    color: #1e3a5f;
-    border-color: #1e3a5f;
-}
-.theme-hoangtube footer {
-    color: #e6eef8;
-}
-
-/* Sách 3: Cam đất sa mạc */
-.theme-nhagiakim {
-    background-color: #c05a20;
-}
-.theme-nhagiakim .book-title-box h1,
-.theme-nhagiakim .content-section h2,
-.theme-nhagiakim .page-links a {
-    color: #9c400e;
-}
-.theme-nhagiakim .content-section h2,
-.theme-nhagiakim .review-box {
-    border-left-color: #d97736;
-}
-.theme-nhagiakim .review-box {
-    background-color: #fff4eb;
-}
-.theme-nhagiakim .genre-tag {
-    background-color: #fde8d7;
-    color: #9c400e;
-    border-color: #d97736;
-}
-.theme-nhagiakim footer {
-    color: #fff3ea;
-}
-
-/* Sách 4: Xanh lá đồng cỏ */
-.theme-demen {
-    background-color: #356444;
-}
-.theme-demen .book-title-box h1,
-.theme-demen .content-section h2,
-.theme-demen .page-links a {
-    color: #264d32;
-}
-.theme-demen .content-section h2,
-.theme-demen .review-box {
-    border-left-color: #4d8b5f;
-}
-.theme-demen .review-box {
-    background-color: #edf7f0;
-}
-.theme-demen .genre-tag {
-    background-color: #e1f2e6;
-    color: #264d32;
-    border-color: #4d8b5f;
-}
-.theme-demen footer {
-    color: #e9f5ec;
-}
-
-/* Sách 5: Đỏ rượu vang */
-.theme-harrypotter {
-    background-color: #6e1e2a;
-}
-.theme-harrypotter .book-title-box h1,
-.theme-harrypotter .content-section h2,
-.theme-harrypotter .page-links a {
-    color: #6e1e2a;
-}
-.theme-harrypotter .content-section h2,
-.theme-harrypotter .review-box {
     border-left-color: #9e2a3b;
 }
-.theme-harrypotter .review-box {
+.theme-tuoitho .review-box {
     background-color: #fdf1f3;
 }
-.theme-harrypotter .genre-tag {
+.theme-tuoitho .genre-tag {
     background-color: #f9e0e4;
     color: #6e1e2a;
     border-color: #9e2a3b;
 }
-.theme-harrypotter footer {
+.theme-tuoitho footer {
     color: #f9e6e9;
+}
+
+/* Sách 2: Xanh đêm bầu trời */
+.theme-hoangtube {
+    background-color: #c05a20;
+}
+.theme-hoangtube .book-title-box h1,
+.theme-hoangtube .content-section h2,
+.theme-hoangtube .page-links a {
+    color: #9c400e;
+}
+.theme-hoangtube .content-section h2,
+.theme-hoangtube .review-box {
+    border-left-color: #d97736;
+}
+.theme-hoangtube .review-box {
+    background-color: #fff4eb;
+}
+.theme-hoangtube .genre-tag {
+    background-color: #fde8d7;
+    color: #9c400e;
+    border-color: #d97736;
+}
+.theme-hoangtube footer {
+    color: #fff3ea;
+}
+
+/* Sách 3: Cam đất sa mạc */
+.theme-nhagiakim {
+    background-color: #f3d37a;
+}
+.theme-nhagiakim .book-title-box h1,
+.theme-nhagiakim .content-section h2,
+.theme-nhagiakim .page-links a {
+    color: #9a4a06;
+}
+.theme-nhagiakim .content-section h2,
+.theme-nhagiakim .review-box {
+    border-left-color: #c26d18;
+}
+.theme-nhagiakim .review-box {
+    background-color: #fef8e2;
+}
+.theme-nhagiakim .genre-tag {
+    background-color: #fef3c7;
+    color: #9a4a06;
+    border-color: #c26d18;
+}
+.theme-nhagiakim footer {
+    color: #4a2e08;
+}
+
+/* Sách 4: Xanh lá đồng cỏ */
+.theme-demen {
+    background-color: #1e3a5f;
+}
+.theme-demen .book-title-box h1,
+.theme-demen .content-section h2,
+.theme-demen .page-links a {
+    color: #1e3a5f;
+}
+.theme-demen .content-section h2,
+.theme-demen .review-box {
+    border-left-color: #d4a017;
+}
+.theme-demen .review-box {
+    background-color: #eef5fc;
+}
+.theme-demen .genre-tag {
+    background-color: #e3eef8;
+    color: #1e3a5f;
+    border-color: #1e3a5f;
+}
+.theme-demen footer {
+    color: #e6eef8;
+}
+
+/* Sách 5: Đỏ rượu vang */
+.theme-harrypotter {
+    background-color: #356444;
+}
+.theme-harrypotter .book-title-box h1,
+.theme-harrypotter .content-section h2,
+.theme-harrypotter .page-links a {
+    color: #264d32;
+}
+.theme-harrypotter .content-section h2,
+.theme-harrypotter .review-box {
+    border-left-color: #4d8b5f;
+}
+.theme-harrypotter .review-box {
+    background-color: #edf7f0;
+}
+.theme-harrypotter .genre-tag {
+    background-color: #e1f2e6;
+    color: #264d32;
+    border-color: #4d8b5f;
+}
+.theme-harrypotter footer {
+    color: #e9f5ec;
 }
 
 /* Tự động xếp dọc khi thu nhỏ màn hình */
